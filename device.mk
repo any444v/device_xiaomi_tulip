@@ -73,3 +73,8 @@ PRODUCT_PACKAGES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/tulip/tulip-vendor.mk)
+
+# F-Droid Privileged Extension (vendor/fdroid/privileged-extension):
+# silent installs and updates for the official F-Droid client.
+PRODUCT_PACKAGES += \
+    F-DroidPrivilegedExtension
