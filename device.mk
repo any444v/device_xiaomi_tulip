@@ -82,3 +82,9 @@ PRODUCT_PACKAGES += \
 # Firmware for USB Wi-Fi adapters (NetHunter), see usb-firmware/README.md
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,device/xiaomi/tulip/usb-firmware/firmware,$(TARGET_COPY_OUT_VENDOR)/firmware)
+
+# Prebuilt apps: official F-Droid client (uses the privileged extension)
+# and the KernelSU-Next manager, see prebuilt-apps/README.md
+PRODUCT_PACKAGES += \
+    FDroid \
+    KernelSUNext

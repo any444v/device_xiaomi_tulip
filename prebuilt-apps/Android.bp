@@ -1,0 +1,22 @@
+// Apps shipped as upstream-signed APKs, so that they keep updating from
+// their own sources: see README.md for where each one comes from.
+
+android_app_import {
+    name: "FDroid",
+    apk: "F-Droid.apk",
+    presigned: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "KernelSUNext",
+    apk: "KernelSU_Next.apk",
+    presigned: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
