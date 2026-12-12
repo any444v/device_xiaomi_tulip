@@ -78,3 +78,7 @@ $(call inherit-product, vendor/xiaomi/tulip/tulip-vendor.mk)
 # silent installs and updates for the official F-Droid client.
 PRODUCT_PACKAGES += \
     F-DroidPrivilegedExtension
+
+# Firmware for USB Wi-Fi adapters (NetHunter), see usb-firmware/README.md
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,device/xiaomi/tulip/usb-firmware/firmware,$(TARGET_COPY_OUT_VENDOR)/firmware)
